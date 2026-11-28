@@ -69,8 +69,9 @@ This helps assess premium sensitivity to adverse mortality experience.
 ## Project Structure
 
 ```text
+Pricing_model.R
 app.R
-mortality_table.csv
+mortality_data_AM92.txt
 validation_tests.R
 README.md
 ```
