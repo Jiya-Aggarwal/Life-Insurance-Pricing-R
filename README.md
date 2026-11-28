@@ -103,3 +103,8 @@ README.md
 Jiya Aggarwal
 
 Aspiring Actuary | IFoA Student | R Programming | Insurance Analytics
+
+[Pricing_Model_demo.zip](https://github.com/user-attachments/files/35552130/Pricing_Model_demo.zip)
+
+
+
